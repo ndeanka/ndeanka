@@ -23,7 +23,7 @@
 
 ## What I can help with
 
-- REST APIs and admin dashboards with Spring Boot and Angular
+- A written API contract, then an Angular admin that calls it
 - Multi-tenant access on PostgreSQL: organizations, branches, and row-level security
 - Performance fixes, Redis caching, background jobs, Docker and CI setup
 
@@ -36,6 +36,8 @@
 | [**inventory-api**](https://github.com/ndeanka/inventory-api) | Spring Boot API: Flyway migrations, Redis caching, Docker Compose, CI |
 | [**inventory-admin**](https://github.com/ndeanka/inventory-admin) | Angular admin panel talking to inventory-api with typed API calls |
 | [**sku-service**](https://github.com/ndeanka/sku-service) | Small Go service: SKU lookup that proxies to inventory-api |
+
+Public samples of the stack. Multi-tenant work is private; walkthrough on request.
 
 ---
 
