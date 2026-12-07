@@ -23,7 +23,7 @@
 
 ## What I can help with
 
-- REST APIs with Spring Boot, documented with OpenAPI, plus an Angular admin that uses them
+- OpenAPI on every API, so the admin is built against a contract
 - Multi-tenant access on PostgreSQL: organizations, branches, and row-level security
 - Performance fixes, Redis caching, background jobs, Docker and CI setup
 
@@ -37,7 +37,7 @@
 | [**inventory-admin**](https://github.com/ndeanka/inventory-admin) | Angular admin panel talking to inventory-api with typed API calls |
 | [**sku-service**](https://github.com/ndeanka/sku-service) | Small Go service: SKU lookup that proxies to inventory-api |
 
-Public samples of the stack. Multi-tenant work is private; walkthrough on request.
+Public samples of the stack. Private work uses one shared PostgreSQL schema and row-level security, with tests that one organization cannot read another's rows.
 
 ---
 
@@ -52,10 +52,6 @@ Public samples of the stack. Multi-tenant work is private; walkthrough on reques
 
 ## Stack
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,ts,angular,postgres,mysql,redis,rabbitmq,docker,githubactions,go&amp;perline=11&amp;theme=dark" alt="Languages and tools I build with" />
-</div>
-
 Java · Spring Boot · Angular/TypeScript · PostgreSQL · MySQL · Redis · RabbitMQ · Docker · GitHub Actions · learning Go.
 
 ---
@@ -63,7 +59,7 @@ Java · Spring Boot · Angular/TypeScript · PostgreSQL · MySQL · Redis · Rab
 ## Languages in my public code
 
 <div align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ndeanka&amp;layout=compact&amp;theme=catppuccin_mocha&amp;hide_border=true&amp;exclude_repo=ndeanka&amp;langs_count=8&amp;hide=php,blade" alt="Top languages in public repos" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ndeanka&amp;layout=compact&amp;theme=catppuccin_mocha&amp;hide_border=true&amp;exclude_repo=ndeanka&amp;langs_count=8&amp;hide=php,blade,html,scss,css,shell,javascript,dockerfile" alt="Top languages in public repos" />
 </div>
 <sub>Based on public repositories only; most client and product work is private.</sub>
 
