@@ -23,9 +23,9 @@
 
 ## What I can help with
 
-- New REST APIs and admin dashboards (Spring Boot + Angular)
-- Multi-tenant SaaS foundations: org/branch access, Postgres row-level security, safe migrations
-- Making production calmer: performance, caching (Redis), background jobs (RabbitMQ), Docker + CI
+- REST APIs and admin dashboards with Spring Boot and Angular
+- Database design and safe schema changes on PostgreSQL or MySQL
+- Performance fixes, Redis caching, background jobs, Docker and CI setup
 
 ---
 
@@ -33,7 +33,7 @@
 
 | Project | What it shows |
 | :--- | :--- |
-| [**inventory-api**](https://github.com/ndeanka/inventory-api) | Production-style Spring Boot API: Flyway migrations, Redis caching, Docker Compose, CI |
+| [**inventory-api**](https://github.com/ndeanka/inventory-api) | Spring Boot API: Flyway migrations, Redis caching, Docker Compose, CI |
 | [**inventory-admin**](https://github.com/ndeanka/inventory-admin) | Angular admin panel talking to inventory-api with typed API calls |
 | [**sku-service**](https://github.com/ndeanka/sku-service) | Small Go service: SKU lookup that proxies to inventory-api |
 
