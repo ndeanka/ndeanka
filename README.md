@@ -52,7 +52,9 @@ Public samples of the stack. Private work uses one shared PostgreSQL schema and 
 
 ## Stack
 
-Java · Spring Boot · Angular/TypeScript · PostgreSQL · MySQL · Redis · RabbitMQ · Docker · GitHub Actions · learning Go.
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,ts,angular,postgres,mysql,redis,rabbitmq,docker,githubactions,go&amp;perline=11&amp;theme=dark" alt="Java, Spring Boot, TypeScript, Angular, PostgreSQL, MySQL, Redis, RabbitMQ, Docker, GitHub Actions, Go" />
+</div>
 
 ---
 
@@ -60,8 +62,9 @@ Java · Spring Boot · Angular/TypeScript · PostgreSQL · MySQL · Redis · Rab
 
 <div align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ndeanka&amp;layout=compact&amp;theme=catppuccin_mocha&amp;hide_border=true&amp;exclude_repo=ndeanka&amp;langs_count=8&amp;hide=php,blade,html,scss,css,shell,javascript,dockerfile" alt="Top languages in public repos" />
+  <br/>
+  <sub>Based on public repositories only; most client and product work is private.</sub>
 </div>
-<sub>Based on public repositories only; most client and product work is private.</sub>
 
 ---
 
