@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:11111b,50:1e1e2e,100:94e2d5&amp;height=160&amp;section=header&amp;text=William%20Mlula&amp;fontSize=40&amp;fontColor=cdd6f4&amp;animation=twinkling&amp;fontAlignY=36&amp;desc=Freelance%20backend%20%26%20full-stack%20%C2%B7%20APIs%20%C2%B7%20migrations%20%C2%B7%20Remote%20%C2%B7%20UTC%2B3&amp;descAlignY=56&amp;descSize=15&amp;descColor=a6adc8" alt="Header banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:11111b,50:1e1e2e,100:94e2d5&amp;height=160&amp;section=header&amp;text=William%20Mlula&amp;fontSize=40&amp;fontColor=cdd6f4&amp;animation=twinkling&amp;fontAlignY=36&amp;desc=Freelance%20backend%20and%20full-stack%20%C2%B7%20APIs%20%C2%B7%20migrations%20%C2%B7%20Remote%20%C2%B7%20UTC%2B3&amp;descAlignY=56&amp;descSize=15&amp;descColor=a6adc8" alt="Header banner" />
 
 <div align="center">
 
