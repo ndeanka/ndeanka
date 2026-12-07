@@ -23,7 +23,7 @@
 
 ## What I can help with
 
-- A written API contract, then an Angular admin that calls it
+- REST APIs with Spring Boot, documented with OpenAPI, plus an Angular admin that uses them
 - Multi-tenant access on PostgreSQL: organizations, branches, and row-level security
 - Performance fixes, Redis caching, background jobs, Docker and CI setup
 
