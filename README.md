@@ -1,9 +1,9 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:11111b,50:1e1e2e,100:94e2d5&amp;height=160&amp;section=header&amp;text=William%20Mlula&amp;fontSize=40&amp;fontColor=cdd6f4&amp;animation=twinkling&amp;fontAlignY=36&amp;desc=Freelance%20backend%20and%20full-stack%20%C2%B7%20APIs%20%C2%B7%20migrations%20%C2%B7%20Remote%20%C2%B7%20UTC%2B3&amp;descAlignY=56&amp;descSize=15&amp;descColor=a6adc8" alt="Header banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:11111b,50:1e1e2e,100:94e2d5&amp;height=160&amp;section=header&amp;text=William%20Mlula&amp;fontSize=40&amp;fontColor=cdd6f4&amp;animation=twinkling&amp;fontAlignY=36&amp;desc=Freelance%20backend%20and%20full-stack%20%C2%B7%20APIs%20%C2%B7%20SaaS%20backends%20%C2%B7%20Remote%20%C2%B7%20UTC%2B3&amp;descAlignY=56&amp;descSize=15&amp;descColor=a6adc8" alt="Header banner" />
 
 <div align="center">
 
   <p>
-    <strong>I build and modernize business systems: APIs, admin panels, and Laravel → Spring Boot migrations.</strong>
+    <strong>I build business systems: REST APIs, admin panels, and multi-tenant SaaS backends with Spring Boot and Angular.</strong>
   </p>
 
   <p>
@@ -23,20 +23,9 @@
 
 ## What I can help with
 
-- New REST APIs and admin dashboards (Spring Boot or Laravel + Angular)
-- Migrating or modernizing a legacy Laravel/PHP system without a big-bang rewrite
+- New REST APIs and admin dashboards (Spring Boot + Angular)
 - Multi-tenant SaaS foundations: org/branch access, Postgres row-level security, safe migrations
 - Making production calmer: performance, caching (Redis), background jobs (RabbitMQ), Docker + CI
-
----
-
-## Case study: pharmacy management system
-
-**The product:** a pharmacy management platform I built in Laravel for multiple organizations and branches: sales, stock, batches and expiry, transfers, and role-based access.
-
-**What I'm doing now:** a phased migration of the backend to Spring Boot 4 / Java 25 on the live shared PostgreSQL schema, with no big-bang cutover: row-level security per tenant, Flyway migrations, documented architecture decisions (ADRs), and integration tests that prove one organization can't see another's data.
-
-**Status:** in progress; walkthrough on request.
 
 ---
 
@@ -46,7 +35,6 @@
 | :--- | :--- |
 | [**inventory-api**](https://github.com/ndeanka/inventory-api) | Production-style Spring Boot API: Flyway migrations, Redis caching, Docker Compose, CI |
 | [**inventory-admin**](https://github.com/ndeanka/inventory-admin) | Angular admin panel talking to inventory-api with typed API calls |
-| [**inventory-jobs**](https://github.com/ndeanka/inventory-jobs) | Laravel background jobs over RabbitMQ: reliable publish/consume of stock events |
 | [**sku-service**](https://github.com/ndeanka/sku-service) | Small Go service: SKU lookup that proxies to inventory-api |
 
 ---
@@ -63,17 +51,17 @@
 ## Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,php,laravel,ts,angular,postgres,mysql,redis,rabbitmq,docker,githubactions,go&amp;perline=13&amp;theme=dark" alt="Languages and tools I build with" />
+  <img src="https://skillicons.dev/icons?i=java,spring,ts,angular,postgres,mysql,redis,rabbitmq,docker,githubactions,go&amp;perline=11&amp;theme=dark" alt="Languages and tools I build with" />
 </div>
 
-Java · Spring Boot · Laravel/PHP · Angular/TypeScript · PostgreSQL · MySQL · Redis · RabbitMQ · Docker · GitHub Actions · learning Go.
+Java · Spring Boot · Angular/TypeScript · PostgreSQL · MySQL · Redis · RabbitMQ · Docker · GitHub Actions · learning Go.
 
 ---
 
 ## Languages in my public code
 
 <div align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ndeanka&amp;layout=compact&amp;theme=catppuccin_mocha&amp;hide_border=true&amp;exclude_repo=ndeanka&amp;langs_count=8" alt="Top languages in public repos" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ndeanka&amp;layout=compact&amp;theme=catppuccin_mocha&amp;hide_border=true&amp;exclude_repo=ndeanka&amp;langs_count=8&amp;hide=php,blade" alt="Top languages in public repos" />
 </div>
 <sub>Based on public repositories only; most client and product work is private.</sub>
 
