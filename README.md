@@ -62,7 +62,20 @@
 
 ## Stack
 
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,php,laravel,ts,angular,postgres,mysql,redis,rabbitmq,docker,githubactions,go&amp;perline=13&amp;theme=dark" alt="Languages and tools I build with" />
+</div>
+
 Java · Spring Boot · Laravel/PHP · Angular/TypeScript · PostgreSQL · MySQL · Redis · RabbitMQ · Docker · GitHub Actions · learning Go.
+
+---
+
+## Languages in my public code
+
+<div align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ndeanka&amp;layout=compact&amp;theme=catppuccin_mocha&amp;hide_border=true&amp;exclude_repo=ndeanka&amp;langs_count=8" alt="Top languages in public repos" />
+</div>
+<sub>Based on public repositories only; most client and product work is private.</sub>
 
 ---
 
