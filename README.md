@@ -17,10 +17,7 @@
 
   <p>
     <a href="mailto:williammlula4@gmail.com"><img src="https://img.shields.io/badge/Hire%20me-Email-2563EB?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Hire me" /></a>
-    <a href="https://www.linkedin.com/in/william-mlula-341a98147/"><img src="https://img.shields.io/badge/Book%20a%20call-LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Book a call" /></a>
   </p>
-
-  <img src="https://komarev.com/ghpvc/?username=ndeanka&amp;label=Profile+views&amp;color=94e2d5&amp;style=flat&amp;labelColor=1e1e2e" alt="Profile views" />
 </div>
 
 ---
@@ -38,7 +35,7 @@ const ndeanka = {
   tools: ["Git", "Docker", "CI/CD"],
   learning: ["Go"],
   architecture: ["REST", "services", "component-driven UI"],
-  superpower: "Tuesday deadlines → shippable increments",
+  superpower: "big scope → small shippable increments",
   nemesis: "bugs that only exist in prod",
 } as const;
 ```
@@ -47,8 +44,7 @@ const ndeanka = {
 # ~/.ndeanka/status.yml
 building: "pharmacy ecosystem (web + mobile)"
 exploring: "Go — small services, concurrency, tooling"
-collabs: "real users, clear scope, adult timelines"
-still_learning: 'saying "no" to Friday deploys'
+collabs: "real users, clear scope, realistic timelines"
 ```
 
 ---
@@ -57,7 +53,7 @@ still_learning: 'saying "no" to Friday deploys'
 
 - **API-first** — contracts before UI polish; typed boundaries between services and clients
 - **Boring in prod** — Redis/RabbitMQ when the domain needs cache or async, not for fashion
-- **Small PRs, green CI** — reviewable increments; migrations thought through before merge
+- **Small commits, green CI** — reviewable increments; migrations thought through before merge
 - **Own the vertical** — UI ↔ API ↔ data ↔ queues; I don’t throw work over the wall
 
 ---
@@ -70,7 +66,7 @@ still_learning: 'saying "no" to Friday deploys'
 | [**inventory-admin**](https://github.com/ndeanka/inventory-admin) | Angular · TypeScript | Public admin UI — signals, OnPush, typed HttpClient against inventory-api |
 | [**inventory-jobs**](https://github.com/ndeanka/inventory-jobs) | Laravel · RabbitMQ | Public async showcase — publish/consume `stock.adjusted` with ack + typed payload |
 | [**sku-service**](https://github.com/ndeanka/sku-service) | Go | Learning service — SKU lookup via stdlib HTTP, proxies to inventory-api |
-| **Pharmacy ecosystem** | Spring · Angular · Laravel | Private/client — full vertical (APIs, admin, jobs); walkthrough on request |
+| **Pharmacy ecosystem** | Spring · Angular · Laravel | Migrating a Laravel pharmacy system to Spring Boot 4 / Java 25 on a shared PostgreSQL schema, with row-level security for multiple tenants, Flyway migrations, and documented ADRs; walkthrough on request |
 
 Public pins above are portfolio samples. Domain depth lives in private pharmacy work.
 
@@ -104,7 +100,6 @@ Public pins above are portfolio samples. Domain depth lives in private pharmacy 
 ## GitHub
 
 <div align="center">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=ndeanka&amp;show_icons=true&amp;theme=catppuccin_mocha&amp;hide_border=true&amp;rank_icon=percentile&amp;include_all_commits=true" alt="GitHub stats" />
   <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ndeanka&amp;layout=compact&amp;theme=catppuccin_mocha&amp;hide_border=true&amp;exclude_repo=ndeanka&amp;langs_count=8" alt="Top languages" />
 </div>
 
