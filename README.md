@@ -85,8 +85,6 @@ Java · Spring Boot · Laravel/PHP · Angular/TypeScript · PostgreSQL · MySQL 
     Have a project in mind? Email <a href="mailto:williammlula4@gmail.com">williammlula4@gmail.com</a> or message me on <a href="https://www.linkedin.com/in/william-mlula-341a98147/">LinkedIn</a>.
   </p>
 
-  <sub><i>“Works on my machine” — professionally avoided.</i></sub>
-
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:94e2d5,50:313244,100:1e1e2e&amp;height=100&amp;section=footer" alt="Footer banner" />
