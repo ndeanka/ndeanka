@@ -3,7 +3,7 @@
 <div align="center">
 
   <p>
-    <strong>I build business systems: REST APIs, admin panels, and multi-tenant SaaS backends with Spring Boot and Angular.</strong>
+    <strong>I build REST APIs and admin panels with Spring Boot and Angular.</strong>
   </p>
 
   <p>
