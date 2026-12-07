@@ -24,7 +24,7 @@
 ## What I can help with
 
 - REST APIs and admin dashboards with Spring Boot and Angular
-- Database design and safe schema changes on PostgreSQL or MySQL
+- Multi-tenant access on PostgreSQL: organizations, branches, and row-level security
 - Performance fixes, Redis caching, background jobs, Docker and CI setup
 
 ---
