@@ -32,22 +32,22 @@
 
 ## Case study: pharmacy management system
 
-**Problem:** a Laravel pharmacy platform serving multiple organizations and branches needed a more robust backend.
+**The product:** a pharmacy management platform I built in Laravel for multiple organizations and branches: sales, stock, batches and expiry, transfers, and role-based access.
 
-**What I did:** phased migration to Spring Boot 4 / Java 25 on the live shared PostgreSQL schema, with row-level security per tenant, Flyway migrations, documented ADRs, and two-tenant integration tests.
+**What I'm doing now:** a phased migration of the backend to Spring Boot 4 / Java 25 on the live shared PostgreSQL schema, with no big-bang cutover: row-level security per tenant, Flyway migrations, documented architecture decisions (ADRs), and integration tests that prove one organization can't see another's data.
 
-Private client work; walkthrough on request.
+**Status:** in progress; walkthrough on request.
 
 ---
 
 ## Public samples
 
-| Project | Description |
+| Project | What it shows |
 | :--- | :--- |
-| [**inventory-api**](https://github.com/ndeanka/inventory-api) | Public API showcase — Flyway, Redis cache, HTTP Basic, Compose + CI |
-| [**inventory-admin**](https://github.com/ndeanka/inventory-admin) | Public admin UI — signals, OnPush, typed HttpClient against inventory-api |
-| [**inventory-jobs**](https://github.com/ndeanka/inventory-jobs) | Public async showcase — publish/consume `stock.adjusted` with ack + typed payload |
-| [**sku-service**](https://github.com/ndeanka/sku-service) | Learning service — SKU lookup via stdlib HTTP, proxies to inventory-api |
+| [**inventory-api**](https://github.com/ndeanka/inventory-api) | Production-style Spring Boot API: Flyway migrations, Redis caching, Docker Compose, CI |
+| [**inventory-admin**](https://github.com/ndeanka/inventory-admin) | Angular admin panel talking to inventory-api with typed API calls |
+| [**inventory-jobs**](https://github.com/ndeanka/inventory-jobs) | Laravel background jobs over RabbitMQ: reliable publish/consume of stock events |
+| [**sku-service**](https://github.com/ndeanka/sku-service) | Small Go service: SKU lookup that proxies to inventory-api |
 
 ---
 
