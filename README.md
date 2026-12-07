@@ -15,9 +15,6 @@
     <a href="https://github.com/ndeanka"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
   </p>
 
-  <p>
-    <a href="mailto:williammlula4@gmail.com"><img src="https://img.shields.io/badge/Hire%20me-Email-2563EB?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Hire me" /></a>
-  </p>
 </div>
 
 ---
@@ -53,7 +50,7 @@ collabs: "real users, clear scope, realistic timelines"
 
 - **API-first** — contracts before UI polish; typed boundaries between services and clients
 - **Boring in prod** — Redis/RabbitMQ when the domain needs cache or async, not for fashion
-- **Small commits, green CI** — reviewable increments; migrations thought through before merge
+- **Small commits, green CI** — reviewable increments; migrations thought through before they ship
 - **Own the vertical** — UI ↔ API ↔ data ↔ queues; I don’t throw work over the wall
 
 ---
@@ -66,7 +63,7 @@ collabs: "real users, clear scope, realistic timelines"
 | [**inventory-admin**](https://github.com/ndeanka/inventory-admin) | Angular · TypeScript | Public admin UI — signals, OnPush, typed HttpClient against inventory-api |
 | [**inventory-jobs**](https://github.com/ndeanka/inventory-jobs) | Laravel · RabbitMQ | Public async showcase — publish/consume `stock.adjusted` with ack + typed payload |
 | [**sku-service**](https://github.com/ndeanka/sku-service) | Go | Learning service — SKU lookup via stdlib HTTP, proxies to inventory-api |
-| **Pharmacy ecosystem** | Spring · Angular · Laravel | Migrating a Laravel pharmacy system to Spring Boot 4 / Java 25 on a shared PostgreSQL schema, with row-level security for multiple tenants, Flyway migrations, and documented ADRs; walkthrough on request |
+| **Pharmacy ecosystem** | Spring · Angular · Laravel | Laravel → Spring Boot 4 / Java 25 migration on shared Postgres · multi-tenant row-level security · Flyway · ADRs; walkthrough on request |
 
 Public pins above are portfolio samples. Domain depth lives in private pharmacy work.
 
